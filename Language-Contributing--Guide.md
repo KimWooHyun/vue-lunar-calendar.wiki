@@ -14,6 +14,8 @@ How to adding language.<br/>
     'lunarShort': ‘[lunar_name_short]’
 }
 ```
+* [country_name_short] - **only English**
+* [order] - translate
 
 ## 2. Add to select option `/demo/App.vue`
 ```html
